@@ -1,0 +1,19 @@
+project_id = "your-project-id"
+
+# Keep true for the first week, review logs, then switch to false to start blocking.
+preview_mode = true
+
+waf_sensitivity = 1
+
+# Add rule sets for the languages the backend is built with:
+# extra_waf_rule_sets = ["nodejs-v33-stable"]   # Node.js
+# extra_waf_rule_sets = ["java-v33-stable"]     # Java / Spring
+# extra_waf_rule_sets = ["php-v33-stable"]      # PHP
+
+# allowlisted_ip_ranges = ["203.0.113.0/24"]
+# blocked_ip_ranges     = []
+# blocked_region_codes  = []
+
+rate_limit_requests     = 600
+rate_limit_interval_sec = 60
+rate_limit_ban_sec      = 300
